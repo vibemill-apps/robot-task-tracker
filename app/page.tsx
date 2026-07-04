@@ -10,7 +10,7 @@ export default function Home() {
   const selectedRegion = regions.find((r) => r.id === selectedId) || regions[0];
 
   return (
-    <main className="h-screen w-screen flex overflow-hidden bg-gray-950 text-gray-100">
+    <main className="h-screen w-screen flex overflow-hidden bg-gray-850 text-gray-100">
       {/* Map area — dominant */}
       <div className="flex-1 h-full p-4 min-w-0">
         <h1 className="text-2xl font-bold mb-2 text-cyan-300">
