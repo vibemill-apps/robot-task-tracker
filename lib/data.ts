@@ -108,3 +108,4 @@ export function getIntensityColor(rate: number): string {
   const b = 50;
   return `rgb(${r}, ${g}, ${b})`;
 }
+// works
